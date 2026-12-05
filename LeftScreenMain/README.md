@@ -1,10 +1,10 @@
-# 09_LVGL_V9_Test
+# LeftScreenMain
 
-[English](README.md) | [简体中文](README_ZH.md)
+[English](README.md)
 
 ## What It Does
 
-Shows an LVGL 9 interface on the reflective LCD.
+Shows a custom dash interface on the reflective LCD.
 
 ## Hardware Required
 
@@ -17,11 +17,11 @@ Shows an LVGL 9 interface on the reflective LCD.
 2. Select **ESP32S3 Dev Module** and set Flash Size **16MB**, Partition Scheme
    **16M Flash (3MB APP/9.9MB FATFS)**, PSRAM **OPI PSRAM**, USB CDC On Boot **Enabled**
    ([screenshot](../../../../docs/images/arduino-tools-configuration.png)).
-3. Open `09_LVGL_V9_Test.ino` and upload.
+3. Open `LeftScreenMain.ino` and upload.
 
 ## Expected Result
 
-The display alternates between two images every 1.5 seconds.
+The display statically shows the left dash screen.
 
 ## Troubleshooting
 
