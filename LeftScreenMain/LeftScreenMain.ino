@@ -15,7 +15,7 @@ static void Lvgl_FlushCallback(lv_display_t *drv, const lv_area_t *area, uint8_t
   }
   RlcdPort.RLCD_Display();
   lv_disp_flush_ready(drv);
-}=
+}
 
 void setup() {
   RlcdPort.RLCD_Init();
